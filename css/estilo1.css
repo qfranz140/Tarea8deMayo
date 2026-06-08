@@ -1,0 +1,125 @@
+body{
+    background-color: rgb(107, 106, 107);
+}
+
+.caja_principal{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 5px;
+}
+.cabeza{
+    padding: 3px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cabecera_texto{
+    width: 100%;
+    height: 100%;
+    background-color: azure;
+    background-size: cover;
+    background-position: center center;
+    border: 5px solid black;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+}
+/* Menu lateral*/
+.menu{
+    width: 10%;
+    height: auto;
+    margin: 5px;
+    background-color: rgb(24, 24, 24);
+    border: 5px solid rgb(242, 241, 241);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0%;
+}
+.menu_list{
+    width: 100%;
+    list-style-type: none;
+    margin: 0;
+    margin-top: 20px;
+    padding: 5px;
+    overflow: hidden;
+    justify-content: flex-start;
+    align-items: stretch;
+}
+.menu_list li{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+}
+.segmentos{
+    /*display: flex;*/
+    /*align-items: center;*/
+    text-align: center;
+    padding: 0 5px;
+    margin: 0;
+    text-decoration: none;
+    height: 100%;
+    width: 100%;
+    align-self: center;
+    flex: 2;
+    margin-left: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.segmentos:hover{
+    background-color: #111;
+    color: gold;
+}
+.segmentos a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: auto;
+}
+.segmentos a:hover{
+    color: gold;
+}
+
+.contenido{
+    width: 90%;
+    height: auto;
+    min-height: 800px;
+    margin: 2px;
+    background-color: azure;
+    border: 5px solid black;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer{
+    width: 100%;
+    height: 50px;
+    margin: 2px;
+    background-color: rgb(24, 24, 24);
+    border: 5px solid rgb(242, 241, 241);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    color: white;
+}
+

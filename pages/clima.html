@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea - Consulta del Clima</title>
+    <link rel="stylesheet" href="../css/estilo1.css">
+    <link rel="stylesheet" href="../css/estilosDeSecciones.css">
+</head>
+<body>
+    <div class="caja_principal">
+        <header class="cabeza">
+            <div class="cabecera_texto">
+                <h1>PÁGINA DE FRANZ GABRIEL</h1>
+            </div>
+        </header>
+
+        <section>
+            <div class="menu">
+                <ul class="menu_list">
+                    <li style="color: white; font-size: 20px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"><strong>MENU SITIO WEB</strong></li>
+                    <li><div class="segmentos"><a href="../index.html">Inicio</a></div></li>
+                    <li><div class="segmentos"><a href="pag2.html">Ejemplos</a></div></li>
+                    <li><div class="segmentos"><a href="pag3.html">CSS</a></div></li>
+                    <li><div class="segmentos"><a href="pag4.html">Formulario</a></div></li>
+                    <li><div class="segmentos"><a href="pag5.html">Conversor Bases</a></div></li>
+                    <li><div class="segmentos"><a href="clima.html">Clima</a></div></li>
+                </ul>
+            </div>
+
+            <div class="contenido">
+                <div class="contenedor_formulario">
+                    <h2>CONSULTA DEL CLIMA</h2>
+                    <hr>
+                    <form id="climaForm" onsubmit="event.preventDefault();">
+                        <div class="campo_formulario">
+                            <label for="ciudad">Ciudad:</label>
+                            <input type="text" id="ciudad" placeholder="Nombre de la ciudad">
+                        </div>
+                        <div class="campo_formulario_boton">
+                            <button type="button" onclick="obtenerClima()">Consultar</button>
+                        </div>
+                    </form>
+                    <div id="resultado" style="margin-top: 20px; text-align: center; font-family: Arial, sans-serif; font-size: 16px;"></div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            Diseñado por Franz Quiroga Vera - 2026 | Universidad Mayor de San Andrés
+        </footer>
+    </div>
+
+    <script src="../js/clima.js"></script>
+</body>
+</html>

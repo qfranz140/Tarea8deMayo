@@ -1,0 +1,70 @@
+/* --- INICIO ESTILO DE PAG4 --- */
+
+.contenedor_formulario {
+    width: 60%;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+.contenedor_formulario h2 {
+    text-align: center;
+    margin-top: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.contenedor_formulario hr {
+    margin-bottom: 20px;
+    border: 1px solid black;
+}
+
+.campo_formulario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.campo_formulario label {
+    width: 40%;
+    font-weight: bold;
+}
+
+.campo_formulario input {
+    width: 55%;
+    padding: 8px;
+    border: 1.5px solid black;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.campo_formulario_boton {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.campo_formulario_boton button {
+    padding: 10px 20px;
+    background-color: rgb(24, 24, 24);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid rgb(242, 241, 241);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.campo_formulario_boton button:hover {
+    background-color: #111;
+    color: gold;
+}
+
+/* --- FIN ESTILO DE PAG4 --- */
+
+/* --- INICIO ESTILO DE PAG5 --- */
+/* (Esta página utiliza los mismos estilos y clases estructuradas de la PAG4) */
+/* --- FIN ESTILO DE PAG5 --- */

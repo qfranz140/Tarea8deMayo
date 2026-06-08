@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea - Formulario</title>
+    <link rel="stylesheet" href="../css/estilo1.css">
+    <link rel="stylesheet" href="../css/estilosDeSecciones.css">
+</head>
+<body>
+    <div class="caja_principal">
+        <header class="cabeza">
+            <div class="cabecera_texto">
+                <h1>PÁGINA DE FRANZ GABRIEL</h1>
+            </div>
+        </header>
+
+        <section>
+            <div class="menu">
+                <ul class="menu_list">
+                    <li style="color: white; font-size: 20px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"><strong>MENU SITIO WEB</strong></li>
+                    <li><div class="segmentos"><a href="../index.html">Inicio</a></div></li>                   
+                    <li><div class="segmentos"><a href="pag2.html">Ejemplos</a></div></li>
+                    <li><div class="segmentos"><a href="pag3.html">CSS</a></div></li>
+                    <li><div class="segmentos"><a href="pag4.html">Formulario</a></div></li>
+                    <li><div class="segmentos"><a href="pag5.html">Conversor Bases</a></div></li>
+                    <li><div class="segmentos"><a href="clima.html">Clima</a></div></li>
+                </ul>
+            </div>
+            
+            <div class="contenido">
+                <div class="contenedor_formulario">
+                    <h2>FORMULARIO DE REGISTRO</h2>
+                    <hr>
+                    <form id="registroForm">
+                        <div class="campo_formulario">
+                            <label for="nombres">Nombre(s):</label>
+                            <input type="text" id="nombres" name="nombres">
+                        </div>
+                        <div class="campo_formulario">
+                            <label for="apPaterno">Apellido Paterno:</label>
+                            <input type="text" id="apPaterno" name="apPaterno">
+                        </div>
+                        <div class="campo_formulario">
+                            <label for="apMaterno">Apellido Materno:</label>
+                            <input type="text" id="apMaterno" name="apMaterno">
+                        </div>
+                        <div class="campo_formulario">
+                            <label for="ci">Número de CI:</label>
+                            <input type="text" id="ci" name="ci">
+                        </div>
+                        <div class="campo_formulario">
+                            <label for="direccion">Dirección:</label>
+                            <input type="text" id="direccion" name="direccion">
+                        </div>
+                        <div class="campo_formulario">
+                            <label for="registroU">Registro Universitario:</label>
+                            <input type="text" id="registroU" name="registroU">
+                        </div>
+                        <div class="campo_formulario">
+                            <label for="fechaNac">Fecha de Nacimiento:</label>
+                            <input type="date" id="fechaNac" name="fechaNac">
+                        </div>
+                        <div class="campo_formulario_boton">
+                            <button type="submit" id="btnVerificar">Verificar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+       </section>
+
+        <footer class="footer">
+            Diseñado por Franz Quiroga Vera - 2026 | Universidad Mayor de San Andrés 
+        </footer>
+    </div>
+    
+    <script src="../js/verificar.js"></script>
+</body>
+</html>
